@@ -1,0 +1,33 @@
+h2:nth-child(1){
+    text-align: center;
+}
+p:nth-child(2)
+{
+    text-align: center;
+    span{
+        background-color: blueviolet;
+    }
+}
+h2:nth-child(3){
+    text-align: center;
+}
+p:nth-child(4){
+    text-align: center;
+    span{
+        background-color: yellow;
+    }
+}
+h2:nth-child(5){
+    text-align: center;
+}
+p:nth-child(6){
+    text-align: center;
+    background-color: bisque;
+}
+h2:nth-child(7){
+    text-align: center;
+}
+p:nth-child(8){
+    text-align: center;
+    background-color:rgb(23, 177, 23);
+}
